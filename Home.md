@@ -3,6 +3,10 @@ Welcome to the MiMPI wiki!
 
 # Description
 
+|   |   | 
+|---|---| 
+| ![MiMPI logo](https://raw.githubusercontent.com/acaldero/MiMPI/master/info/mimpi_logo.png) | [Spanish](https://github.com/acaldero/MiMPI/blob/master/info/i-m-mpi-v6.ppt?raw=true) and [English](https://github.com/acaldero/MiMPI/blob/master/info/ms.2.ppt?raw=true) slides | 
+
 MiMPI is an implementation of MPI with thread-safe semantic.  
 MiMPI provides an implementation that can be used in multithread applications.  
 MiMPI uses threads to increase the performance of collective operations and non-blocking operations.  
